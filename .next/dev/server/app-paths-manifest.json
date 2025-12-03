@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/articles/page": "app/articles/page.js",
+  "/audio/page": "app/audio/page.js",
+  "/books/[id]/page": "app/books/[id]/page.js",
+  "/books/page": "app/books/page.js",
+  "/page": "app/page.js",
+  "/quiz/page": "app/quiz/page.js"
+}

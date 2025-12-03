@@ -1,0 +1,21 @@
+{
+  "supportedLanguages": ["uz", "ru", "en"],
+  "defaultLanguage": "uz",
+  "languages": {
+    "uz": {
+      "name": "O'zbek",
+      "nativeName": "O'zbek",
+      "direction": "ltr"
+    },
+    "ru": {
+      "name": "Russian",
+      "nativeName": "Русский",
+      "direction": "ltr"
+    },
+    "en": {
+      "name": "English",
+      "nativeName": "English",
+      "direction": "ltr"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/articles/page": "/articles",
+  "/audio/page": "/audio",
+  "/audiobooks/page": "/audiobooks",
+  "/blog/[id]/page": "/blog/[id]",
+  "/blog/page": "/blog",
+  "/books/[id]/page": "/books/[id]",
+  "/books/page": "/books",
+  "/page": "/",
+  "/quiz/page": "/quiz"
+}
